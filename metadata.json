@@ -1,0 +1,6 @@
+{
+  "name": "PIXORA",
+  "description": "Your Image. One Link. One QR. Upload images, generate unique shareable webpage links, and export scannable QR codes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
